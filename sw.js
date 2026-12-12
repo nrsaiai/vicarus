@@ -1,9 +1,9 @@
 // Vicarus: offline support.
 // App files are cached on install; satellite tiles and fonts are cached as you view them.
-const VERSION = "v0.13";
+const VERSION = "v0.14";
 const APP = `app-${VERSION}`, TILES = "tiles", FONTS = "fonts";
 const MAX_TILES = 1500;
-const APP_FILES = ["./", "index.html", "places.js", "manifest.webmanifest",
+const APP_FILES = ["./", "index.html", "vi/", "en/", "places.js", "manifest.webmanifest", "manifest-vi.webmanifest", "manifest-en.webmanifest",
   "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/favicon-64.png"];
 
 self.addEventListener("install", e => {
@@ -49,6 +49,6 @@ self.addEventListener("fetch", e => {
       if (res.ok) { const copy = res.clone(); caches.open(APP).then(c => c.put(req, copy)); }
       return res;
     }).catch(async () => (await caches.match(req, {ignoreSearch: true})) ||
-                         (req.mode === "navigate" ? caches.match("index.html") : Response.error())));
+                         (req.mode === "navigate" ? (caches.match(url.pathname.includes("/en") ? "en/" : "vi/")) : Response.error())));
   }
 });

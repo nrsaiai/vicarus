@@ -1,0 +1,38 @@
+{
+  "name": "Vicarus · Vietnam from above",
+  "short_name": "Vicarus",
+  "description": "A new satellite view of Vietnam every time you open it: 500 places, from Hà Giang to Cà Mau, Hoàng Sa and Trường Sa.",
+  "lang": "en",
+  "id": "en/",
+  "start_url": "en/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1412",
+  "theme_color": "#0b1412",
+  "categories": [
+    "travel",
+    "photo",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Vicarus · Việt Nam từ trên cao",
+  "short_name": "Vicarus",
+  "description": "Mỗi lần mở là một góc Việt Nam nhìn từ vệ tinh: 500 địa điểm, từ Hà Giang đến Cà Mau, Hoàng Sa và Trường Sa.",
+  "lang": "vi",
+  "id": "vi/",
+  "start_url": "vi/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1412",
+  "theme_color": "#0b1412",
+  "categories": [
+    "travel",
+    "photo",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

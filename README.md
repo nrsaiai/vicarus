@@ -4,6 +4,8 @@
 
 A new satellite view of Vietnam every time you open it: 500 hand-picked places, from the Hà Giang passes to Cà Mau Cape, Hoàng Sa and Trường Sa.
 
+**Addresses:** Vietnamese at `/vi/`, English at `/en/`. The home address opens the language used last time, or the browser's language.
+
 **Install on iPhone:** open the site in Safari → Share → *Add to Home Screen*.
 
 - Swipe or use ← → for the next place, ♡ to save, ⤓ to save the view as a wallpaper
